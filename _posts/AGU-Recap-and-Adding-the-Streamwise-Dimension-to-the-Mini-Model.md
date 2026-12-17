@@ -1,4 +1,4 @@
-# AGU Recap and Adding the Streamwise Dimension to the Mini Model
+# AGU Recap and Looking at Bed Change for the Flood Duration Experiments
 
 ## AGU Recap
 
@@ -20,6 +20,15 @@ Personal goals for this next quarter are:
 - start thinking about what a potential paper/first chapter could be for me
 - think about leadership positions and service roles that I am passionate about
 - I found myself very drawn to the more experimental/small scale fluid mechanics posters and talks of sediment transport and abrasion. Would love to think more about sediment down the line. This was also very validating for me that I love my research area!
-  
+
+# Comparing Bed Change for the Flood Duration Experiments
+
+I used my code for visualizing bed change that I was developing before starting the Mini Model to look at the differences in bed change between the 1-day, 3-day, and 7-day long floods.
+
+<img width="1341" alt="image" src="https://github.com/user-attachments/assets/fdc4a8e1-aee4-4c88-956b-88195956db94" />
+
+
+
+
 
 
